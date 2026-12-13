@@ -1,138 +1,125 @@
-SATOSHI TERMINAL
+# SATOSHI TERMINAL
+### Bitcoin Market Dashboard for Xbox 360
 
-A Bitcoin market dashboard for the Xbox 360.
+**Bitcoin meets the Xbox 360.**
 
-SATOSHI TERMINAL is a native homebrew application for the Xbox 360, designed for RGH/JTAG consoles. It brings Bitcoin market data and a dedicated trading-style dashboard to the Xbox 360.
+SATOSHI TERMINAL is a native homebrew application for the Microsoft Xbox 360, designed for RGH/JTAG modified consoles.
 
-The project is written in C and built with the Xbox 360 XSDK toolchain.
+It brings Bitcoin market information directly to the Xbox 360 with a custom dashboard, live BTC/USD prices and graphical market visualizations.
 
-Features
+Built with C17 and the Xbox 360 XSDK toolchain.
 
-Native Xbox 360 application
+---
 
-Bitcoin BTC/USD market data
+## Features
 
-Coinbase market data integration
+- Native Xbox 360 homebrew application
+- Bitcoin BTC/USD market data
+- Coinbase market data integration
+- Live price information
+- 24-hour high and low statistics
+- Bitcoin price charts
+- Line chart visualization
+- Candlestick visualization
+- Custom GPU-rendered interface
+- Dark dashboard with gold accents
+- Xbox 360 controller support
+- 1280 × 720 display design
 
-Live price display
+*Features may vary between development versions.*
 
-24-hour market statistics
+---
 
-Bitcoin price chart
+## Requirements
 
-Line chart and candlestick visualization
+### Xbox 360
 
-Controller-based navigation (in development)
+- Xbox 360 console
+- RGH or JTAG modification
+- Aurora, XeXMenu or another XEX file manager
+- USB drive or internal HDD
+- Working internet connection
 
-Custom dark interface with gold accents
+### Development
 
-GPU-accelerated rendering using the XSDK
+- Linux / CachyOS
+- Xbox 360 XSDK
+- PowerPC GCC cross-compiler
+- CMake
+- Ninja
+- Git
 
-Screenshots
+---
 
-Screenshots will be added here.
+# Installation on Xbox 360
 
-Requirements
+## 1. Download
 
-Hardware
+Download the latest available release from the GitHub Releases section.
 
-Xbox 360
+You need these two files:
 
-RGH or JTAG modification
+- `SATOSHI.xex`
+- `cacert.pem`
 
-Storage device (USB or internal HDD)
+**Both files are required for the intended installation.** The certificate bundle is used for HTTPS certificate verification when configured by the application.
 
-Development
+## 2. Prepare the installation folder
 
-Linux (CachyOS tested)
+Create a folder named `SATOSHI` on your USB drive.
 
-Xbox 360 XSDK
+Copy both files into it.
 
-PowerPC XSDK GCC toolchain
+```text
+USB:/
+└── SATOSHI/
+    ├── SATOSHI.xex
+    └── cacert.pem
+```
 
-CMake
+Alternatively, install it on the internal HDD:
 
-Ninja
+```text
+HDD1:/
+└── Apps/
+    └── SATOSHI/
+        ├── SATOSHI.xex
+        └── cacert.pem
+```
 
-Build
+## 3. Copy to Xbox 360
 
-Clone the repository:
+1. Connect the USB drive to your Xbox 360.
+2. Start XeXMenu or another file manager.
+3. Open the USB drive.
+4. Navigate to the `SATOSHI` folder.
+5. Make sure both files are present.
 
-git clone https://github.com/YOUR_USERNAME/SATOSHI.git
-cd SATOSHI
+## 4. Launch the application
 
-Configure the project:
+1. Select `SATOSHI.xex`.
+2. Press A to launch.
+3. Wait for the application to initialize.
 
-cmake -S . -B build -G Ninja
+The application is designed for Xbox 360 consoles with RGH/JTAG.
 
-Build:
+## 5. Internet connection
 
-cmake --build build
+A working internet connection is required for online Bitcoin market information.
 
-The resulting executable should be located at:
+Make sure your console can access the internet.
 
-build/SATOSHI.xex
+---
 
-Installation
+# SSL Certificate Bundle
 
-Build the project.
+SATOSHI TERMINAL uses HTTPS for online market data.
 
-Copy SATOSHI.xex to your Xbox 360.
+The `cacert.pem` file contains trusted Certificate Authority certificates used to verify HTTPS server certificates.
 
-Launch the executable using XeXMenu, Aurora or a file manager.
+### Important
 
-Make sure your console has an internet connection for market data.
-
-Technology
-
-C17
-
-Xbox 360 XSDK
-
-PowerPC GCC
-
-CMake
-
-Ninja
-
-Coinbase market data API
-
-Custom GPU rendering
-
-Project Status
-
-Experimental / Active Development
-
-SATOSHI TERMINAL is currently under development. Features, rendering, market connectivity and controller support may change between builds.
-
-The application is designed for Xbox 360 RGH/JTAG consoles.
-
-Disclaimer
-
-SATOSHI TERMINAL is an informational Bitcoin market dashboard.
-
-It is not a trading platform and does not provide financial advice. Market data may be delayed, unavailable or inaccurate.
-
-Bitcoin investments involve risk.
-
-License
-
-License information will be added.
-
-Contributions
-
-Suggestions, bug reports and contributions are welcome.
-
-If you find a bug, please open a GitHub Issue and include:
-
-Xbox 360 model
-
-RGH/JTAG configuration
-
-Application version
-
-satoshi.log
-
-Description of the issue
-
-SATOSHI TERMINAL — Bitcoin on Xbox 360.
+- Keep the filename exactly `cacert.pem`.
+- Place it in the same directory as `SATOSHI.xex`.
+- Do not modify the certificate file.
+- Keep
